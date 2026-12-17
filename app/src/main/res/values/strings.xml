@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Návyky</string>
+
+    <!-- Hlavní obrazovka -->
+    <string name="add_habit">Přidat návyk</string>
+    <string name="settings">Nastavení vzhledu</string>
+    <string name="empty_title">Zatím žádné návyky</string>
+    <string name="empty_text">Klepni na + a přidej svůj první návyk.</string>
+    <string name="mark_done">Označit jako splněné</string>
+    <string name="mark_undone">Zrušit splnění</string>
+
+    <!-- Motiv -->
+    <string name="theme_system">Podle systému</string>
+    <string name="theme_light">Světlý režim</string>
+    <string name="theme_dark">Noční režim</string>
+
+    <!-- Detail -->
+    <string name="back">Zpět</string>
+    <string name="edit">Upravit</string>
+    <string name="delete">Smazat</string>
+    <string name="stat_current">Aktuální série</string>
+    <string name="stat_best">Nejdelší série</string>
+    <string name="stat_total">Celkem splněno</string>
+    <string name="calendar_hint">Klepnutím na den můžeš splnění přidat nebo zrušit.</string>
+    <string name="delete_title">Smazat návyk?</string>
+    <string name="delete_text">Návyk „%s“ i celá jeho historie budou smazány.</string>
+    <string name="cancel">Zrušit</string>
+    <string name="created_on">Sledováno od %s</string>
+
+    <!-- Formulář -->
+    <string name="new_habit">Nový návyk</string>
+    <string name="edit_habit">Upravit návyk</string>
+    <string name="field_name">Název</string>
+    <string name="field_description">Popis (nepovinné)</string>
+    <string name="field_icon">Ikona</string>
+    <string name="field_color">Barva</string>
+    <string name="error_name">Zadej název návyku</string>
+    <string name="save">Uložit</string>
+    <!-- Redesign -->
+    <string name="today_title">Dnes</string>
+    <string name="section_habits">Návyky</string>
+    <string name="summary_done_label">Splněno dnes</string>
+    <string name="summary_done_value">%1$d z %2$d</string>
+    <string name="summary_streak_label">Nejlepší aktuální série</string>
+    <string name="days_count">%d dní</string>
+    <string name="stat_week">Tento týden</string>
+    <string name="success_30">Úspěšnost za 30 dní</string>
+    <string name="success_value">%1$d z %2$d dní</string>
+    <string name="chart_weeks">Posledních 8 týdnů</string>
+    <string name="chart_weekdays">Podle dnů v týdnu</string>
+    <string name="prev_month">Předchozí měsíc</string>
+    <string name="next_month">Další měsíc</string>
+</resources>

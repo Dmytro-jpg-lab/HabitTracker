@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Kroužek průběhu (podklad) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#3330D158"
+        android:strokeWidth="7"
+        android:pathData="M54,32a22,22 0,1 1,0 44a22,22 0,1 1,0 -44z" />
+    <!-- Kroužek průběhu (3/4) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#30D158"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:pathData="M54,32a22,22 0,1 1,-22 22" />
+    <!-- Fajfka -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M45,55 L51,61 L63,48" />
+</vector>
